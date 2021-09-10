@@ -1,1 +1,4 @@
 ## 9/10/2021
+Not much work in terms of code, but lots of work was done in terms of getting done the mapping of the database and figuring out what database manager we should use in the future. Next week will consist of more coding, particularly on the database front as we try to do the initial load and start to properly map all the properties that we need to get it done. If that gets done, I will start to look more into certain queries that we would need to run for certain types of tasks for our website. Not entirely sure what those will be as of yet, but it would be a nice thing to start thinking of to get ahead of the game.
+
+## 9/17/2021
