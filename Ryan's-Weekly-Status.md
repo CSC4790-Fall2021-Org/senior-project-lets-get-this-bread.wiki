@@ -1,0 +1,3 @@
+## 09.10.2021
+
+I worked on getting a general website up for the project. This involved taking a sample site I was able to find, removing the content we currently do not need, and setting up pages for future project functionality. The site is mainly coded with HTML & CSS, with JavaScript elements. There is currently a home page, a page for the cookbook functionality, and a page for the grocery list functionality. I will be adding an 'About Us' page to showcase our team, along with a 'Contact Us' page for user support. Overall, I haven't run into many issues, as we haven't integrated functionality into the web pages as of yet.
