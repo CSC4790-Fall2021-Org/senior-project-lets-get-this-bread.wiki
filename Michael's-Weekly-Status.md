@@ -1,0 +1,2 @@
+## 9.10.21
+This week we worked on the web scraper. That required researching and seeing whether it would output the data in a format that would work for us. Once we had found a data output format that worked for us we worked on the scraper and it is now fully operational outputting the data to be used directly into a SQL database. 
