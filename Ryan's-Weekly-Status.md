@@ -1,3 +1,7 @@
 ## 09.10.2021
 
 I worked on getting a general website up for the project. This involved taking a sample site I was able to find, removing the content we currently do not need, and setting up pages for future project functionality. The site is mainly coded with HTML & CSS, with JavaScript elements. There is currently a home page, a page for the cookbook functionality, and a page for the grocery list functionality. I will be adding an 'About Us' page to showcase our team, along with a 'Contact Us' page for user support. Overall, I haven't run into many issues, as we haven't integrated functionality into the web pages as of yet.
+
+## 09.17.2021
+
+I continued looking at the web solutions we would utilize to eventually publish our web application on. After meeting together as a group on a Zoom call this week, we went over a few things. We identified the general design of our database. Most importantly, we looked at the web scraper that we've developed, and saw how the resulting Excel spreadsheets it creates would be directly importable into our future database. Naturally, we would then query that database to provide functionality for the UI. I looked into possibly utilizing an ASP.NET Web Form (a great suggestion from Michael) as the general structure of our web application, which would encompass both the cookbook and grocery list aspects of our projects planned functionality. Overall, a very productive week in terms of planning and figuring out what will/won't work in the future.
