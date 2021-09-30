@@ -6,3 +6,6 @@ This week we met and discussed the structure of the database based on the data r
 
 ## 9.24.21
 This week we worked on the implementation of the database using the data structures in the web scraper. I worked on fixing some of the double counting of ingredients based on the feedback given last class. 
+
+## 9.31.21
+This week I continued to work on the double counting in the ingredients. These are the issues I found: trailing spaces and commas in the ingredient name led to them being put in quotations in the CSV, some ingredients had asterisks, some had parentheses with instructions, and some had "for garnish" etc. at the end that isn't really important. The last two issues are still being dealt with to make sure the removal of them isn't getting rid of important information, but the size of the data returned has shrunk a good amount. 
