@@ -9,3 +9,6 @@ I continued looking at the web solutions we would utilize to eventually publish 
 ## 09.24.2021
 
 I performed some more research on the ASP.NET Web Form as a means of creating a front end for our project. I hope to have a primitive working solution done by next week. Additionally, I helped get our presentation materials together for the Sprint 1 Review. We have a basic database setup, that is awaiting the data created by our web scraper. We will soon load the CSV files that the scraper creates into the database. A blocker I had this week was that I had many different things going on at once, and it hindered my ability to put significant time into all the different things going on. Moving forward, my schedule will become more regular, and that will help me stay organized.
+
+## 10.01.2021
+I shifted gears this week in regards to UI development. Through an internship experience I've had this fall, I have been developing using JavaScript/Node.js/React. Through these experiences, I believe that moving forward I will work towards developing the UI through the technologies I just listed. Additionally, I explored ways in which I could make HTTP requests from React to our PostgreSQL database (which we built last week). HTTP requests are possible between the two technologies, so I should be able to do so after I have gotten the basic UI elements created.
