@@ -12,3 +12,7 @@ This week we worked on the implementation of the database using the data structu
 (There is no 31st of September :) - jdob)
 
 This week I continued to work on the double counting in the ingredients. These are the issues I found: trailing spaces and commas in the ingredient name led to them being put in quotations in the CSV, some ingredients had asterisks, some had parentheses with instructions, and some had "for garnish" etc. at the end that isn't really important. The last two issues are still being dealt with to make sure the removal of them isn't getting rid of important information, but the size of the data returned has shrunk a good amount. 
+
+#9.38.21 (10.08.21)
+
+This week I spent a lot of time looking over the newly shrunken data and determining whether I was losing any pertinent information or if the data still needed to be altered. The answer was yes on both fronts, so I worked on making some of the removals more careful as well as getting out a lot of filler words that was leading to duplicates. This is still very much a work in progress, but I'm seeing a lot of improvements. 
