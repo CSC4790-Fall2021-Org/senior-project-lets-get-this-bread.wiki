@@ -12,3 +12,6 @@ I performed some more research on the ASP.NET Web Form as a means of creating a 
 
 ## 10.01.2021
 I shifted gears this week in regards to UI development. Through an internship experience I've had this fall, I have been developing using JavaScript/Node.js/React. Through these experiences, I believe that moving forward I will work towards developing the UI through the technologies I just listed. Additionally, I explored ways in which I could make HTTP requests from React to our PostgreSQL database (which we built last week). HTTP requests are possible between the two technologies, so I should be able to do so after I have gotten the basic UI elements created.
+
+## 10.08.2021
+This week I continued to work on my new React implementation of the UI. I was able to set up table elements for the recipes to go on, where the user can sort any of the recipes by their type. Also, there is a login & register page for users (no functionality yet). Moving forward, I will continue to make changes to the UI to prepare it to connect to the database. Once connected, I will pull all of the data into the tables, and then all of the recipes will be accessible to the user. After that, I will work on implementing the grocery list aspect, and eventually make it functional
