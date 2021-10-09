@@ -6,3 +6,6 @@ This week was a lot of planning on our team's side of things. We started to real
 
 ## 10/1/2021
 With our databases finally understood, I got to work this week starting to come up with queries for the many different ways that we would utilize our website. There are plenty of different use cases that I had to figure out, ranging from how it would be displayed on a home page, displaying the unique data on a specific recipe site, or even a search function where we could look up recipes by genre or even a specific ingredient. There are plenty of different queries I started working on and have completed, and next week I aim to start potentially getting them implemented into our website.
+
+## 10/8/2021
+Unfortunately this week, I was not able to make as much progress as I would have hoped to. With the havoc of midterms, I was not able to really make any progress on my end with the implementation. But, with the fall break approaching I will spend time working on everything I wanted to get done. I should be able to get everything I want to get done before our demo next week.
