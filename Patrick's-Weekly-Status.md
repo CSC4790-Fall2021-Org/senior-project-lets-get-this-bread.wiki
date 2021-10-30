@@ -9,3 +9,6 @@ With our databases finally understood, I got to work this week starting to come 
 
 ## 10/8/2021
 Unfortunately this week, I was not able to make as much progress as I would have hoped to. With the havoc of midterms, I was not able to really make any progress on my end with the implementation. But, with the fall break approaching I will spend time working on everything I wanted to get done. I should be able to get everything I want to get done before our demo next week.
+
+## 10/29/2021
+For this week, it was more of me making sure that the queries were finalized and start researching how to connect our database to the frontend of our website so it can start talking to each other. I plan to sit down with Ryan and Mike one night this week so we can really make some headway on it. We are really prioritizing this as it is the most crucial part of our project to date.
