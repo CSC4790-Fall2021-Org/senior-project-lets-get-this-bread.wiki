@@ -16,3 +16,7 @@ This week I continued to work on the double counting in the ingredients. These a
 ## 9.38.21 (10.08.21)
 
 This week I spent a lot of time looking over the newly shrunken data and determining whether I was losing any pertinent information or if the data still needed to be altered. The answer was yes on both fronts, so I worked on making some of the removals more careful as well as getting out a lot of filler words that was leading to duplicates. This is still very much a work in progress, but I'm seeing a lot of improvements. 
+
+## 10.29.21
+
+This week I worked on the finishing touches of the web scraper as I think it is time to move on and assist with the front end and database. I opted for shrinking the data as much as possible and potentially losing some minor details that may be important to certain recipes. With a shrunken data set being the end goal I believe we can live with the minor data loss.
