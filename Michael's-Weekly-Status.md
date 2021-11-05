@@ -20,3 +20,7 @@ This week I spent a lot of time looking over the newly shrunken data and determi
 ## 10.29.21
 
 This week I worked on the finishing touches of the web scraper as I think it is time to move on and assist with the front end and database. I opted for shrinking the data as much as possible and potentially losing some minor details that may be important to certain recipes. With a shrunken data set being the end goal I believe we can live with the minor data loss.
+
+## 11.05.21
+
+This week everyone's greatest fear became a reality, the format of the site changed and the scraper broke. I spent my time altering the code to make it work again without changing the webscraper a large degree. From this point on we plan on working on the usage of the scraper in conjunction with the other parts of the project. 
