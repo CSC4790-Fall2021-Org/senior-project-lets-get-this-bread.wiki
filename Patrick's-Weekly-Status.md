@@ -12,3 +12,6 @@ Unfortunately this week, I was not able to make as much progress as I would have
 
 ## 10/29/2021
 For this week, it was more of me making sure that the queries were finalized and start researching how to connect our database to the frontend of our website so it can start talking to each other. I plan to sit down with Ryan and Mike one night this week so we can really make some headway on it. We are really prioritizing this as it is the most crucial part of our project to date.
+
+## 11/5/2021
+This week, Ryan and I met together so we could start working on getting the database speaking to the UI. A problem occurred with my machine when trying to correct this issue so we primarily had to work on Ryan's machine. I had done plenty of research beforehand so I feel prepared for getting some version of the implementation done with. As a result, we have started work but we have plenty more to get done before our presentation this coming week. Our entire group plans to meet up this coming week to finalize the work we have done so we can get it into some working shape for our sprint review, while also outlining what has to get done in our final sprint before presentations.
