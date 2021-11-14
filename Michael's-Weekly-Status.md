@@ -24,3 +24,7 @@ This week I worked on the finishing touches of the web scraper as I think it is 
 ## 11.05.21
 
 This week everyone's greatest fear became a reality, the format of the site changed and the scraper broke. I spent my time altering the code to make it work again without changing the webscraper a large degree. From this point on we plan on working on the usage of the scraper in conjunction with the other parts of the project. 
+
+## 11.12.21
+
+This week we got to work on linking all of the parts of the project to create on cohesive product. We rebuilt the app using asp.net and had a basic functioning app only to realize that it was built using a vb.net code behind, so we took what we could use from the original app and rebuilt it using a c# code behind instead. I then worked on making the individual recipe pages and ensuring that data persisted between pages. The next step is to create a working grocery list. 
