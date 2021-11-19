@@ -15,3 +15,6 @@ For this week, it was more of me making sure that the queries were finalized and
 
 ## 11/5/2021
 This week, Ryan and I met together so we could start working on getting the database speaking to the UI. A problem occurred with my machine when trying to correct this issue so we primarily had to work on Ryan's machine. I had done plenty of research beforehand so I feel prepared for getting some version of the implementation done with. As a result, we have started work but we have plenty more to get done before our presentation this coming week. Our entire group plans to meet up this coming week to finalize the work we have done so we can get it into some working shape for our sprint review, while also outlining what has to get done in our final sprint before presentations.
+
+## 11/19/2021
+With the project winding down, we started to talk about what features we should look into implementing before our final project presentation. One of those is the use of a potential algorithm that would pull a random recipe that would then act as a front page for our website. We also want to potentially add the shopping list, but how we would go about it is still to be determined. Ultimately, what we decided to focus on as a very bare bonds add is to add a polish our site so that way it can look and function better for our final presentation.
