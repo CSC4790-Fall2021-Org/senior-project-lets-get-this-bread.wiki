@@ -28,3 +28,7 @@ This week everyone's greatest fear became a reality, the format of the site chan
 ## 11.12.21
 
 This week we got to work on linking all of the parts of the project to create on cohesive product. We rebuilt the app using asp.net and had a basic functioning app only to realize that it was built using a vb.net code behind, so we took what we could use from the original app and rebuilt it using a c# code behind instead. I then worked on making the individual recipe pages and ensuring that data persisted between pages. The next step is to create a working grocery list. 
+
+## 11.19.21
+
+This week I worked on some minor changes to the individual recipe page to make it more appealing as well as a fix to the code of the recipe list page that caused a bug. I also put some thought into how I'm going to handle the grocery list page and storing that data between pages. 
