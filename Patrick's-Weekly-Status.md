@@ -18,3 +18,6 @@ This week, Ryan and I met together so we could start working on getting the data
 
 ## 11/19/2021
 With the project winding down, we started to talk about what features we should look into implementing before our final project presentation. One of those is the use of a potential algorithm that would pull a random recipe that would then act as a front page for our website. We also want to potentially add the shopping list, but how we would go about it is still to be determined. Ultimately, what we decided to focus on as a very bare bonds add is to add a polish our site so that way it can look and function better for our final presentation.
+
+## 11/26/2021
+This week we are working on the final algorithm that we need for our website. We are currently working on implementing the final features for our website before the presentations. We are working on adding in a counter that outputs final price for the amount of groceries in our cart, while also adding quality of life improvements across the site. While it is not a part of my original goal of the project being in charge of the database, I’m welcoming the challenge of working on other parts of the project that I’m not familiar with.
