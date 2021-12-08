@@ -32,3 +32,11 @@ This week we got to work on linking all of the parts of the project to create on
 ## 11.19.21
 
 This week I worked on some minor changes to the individual recipe page to make it more appealing as well as a fix to the code of the recipe list page that caused a bug. I also put some thought into how I'm going to handle the grocery list page and storing that data between pages. 
+
+## 11.26.21
+
+This week I created the grocery list page with buttons to add items from the recipe page to your individual grocery list. 
+
+## 12.3.21
+
+This week I added an add all button to the recipe page so that it automatically adds all the ingredients to the grocery list. I also added a total that showed the total cost of your grocery list that updated as it was changed using the remove buttons that I also added this week. 
